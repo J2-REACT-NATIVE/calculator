@@ -8,14 +8,14 @@ interface Props {
   color?: string;
   blackText?: boolean;
   onPress: () => void;
-  doubledSize?: boolean;
+  doubleSize?: boolean;
 }
 const CalculatorButton = ({
   label,
   color = Colors.darkGray,
   blackText = false,
   onPress,
-  doubledSize = false,
+  doubleSize = false,
 }: Props) => {
   return (
     // <Pressable style={{ ...globalStyles.button, backgroundColor: color }}>
@@ -24,7 +24,7 @@ const CalculatorButton = ({
         ...globalStyles.button,
         backgroundColor: color,
         opacity: pressed ? 0.8 : 0.1,
-        width: doubledSize ? 180 : 80,
+        width: doubleSize ? 180 : 80,
       })}
       onPress={()=> {
         //
